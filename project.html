@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Detail — Bee and Brands</title>
+  <meta name="description" content="Detailed case study template featuring project objectives, creative strategy, design process, gallery, and outcomes." />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <div id="project-detail-root">
+      <section class="page-hero page-hero-white">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a><span class="sep">/</span>
+            <a href="projects.html">Projects</a><span class="sep">/</span>
+            <span id="detail-breadcrumb">Case Study</span>
+          </nav>
+          <span class="placeholder-pill" id="detail-label" style="margin-bottom:1.1rem;"></span>
+          <h1 class="display-xl" id="detail-title">Loading project...</h1>
+          <p class="lead text-muted-dark" id="detail-summary" style="margin-top:1.2rem;"></p>
+          <div class="detail-hero-img" id="detail-hero-img"></div>
+        </div>
+      </section>
+
+      <section class="section surface-light">
+        <div class="container">
+          <dl class="detail-meta-strip" id="detail-meta"></dl>
+
+          <div class="bento-grid" style="margin-bottom:3.5rem;">
+            <article class="bento-card span-6">
+              <span class="bento-index">01 / Objectives</span>
+              <h3>Project Goals</h3>
+              <ul id="detail-objectives" style="display:grid;gap:0.7rem;padding-left:1.2rem;list-style:disc;color:var(--text-dark-muted);"></ul>
+            </article>
+            <article class="bento-card bento-card-soft span-6">
+              <span class="bento-index">02 / Creative Strategy</span>
+              <h3>Strategic Direction</h3>
+              <p class="text-muted-dark" id="detail-strategy" style="line-height:1.75;"></p>
+            </article>
+          </div>
+
+          <span class="eyebrow">03 / Design Process</span>
+          <h2 class="display-md" style="margin-bottom:1.75rem;">Execution phases</h2>
+          <div class="bento-grid" id="detail-process" style="margin-bottom:3.5rem;"></div>
+
+          <span class="eyebrow">04 / Project Gallery</span>
+          <h2 class="display-md" style="margin-bottom:1.75rem;">Click any frame to expand</h2>
+          <div class="detail-gallery" id="detail-gallery" style="margin-bottom:3.5rem;"></div>
+
+          <span class="eyebrow">05 / Project Outcomes</span>
+          <h2 class="display-md" style="margin-bottom:1.75rem;">Add approved outcomes only</h2>
+          <div class="bento-grid" id="detail-outcomes"></div>
+        </div>
+      </section>
+
+      <section class="section surface-light-alt">
+        <div class="container">
+          <div class="cta-band reveal" id="detail-next-wrap">
+            <div class="cta-band-content" id="detail-next"></div>
+            <div class="cta-band-actions">
+              <a class="btn btn-outline-dark" href="projects.html">← All Projects</a>
+              <a class="btn btn-gold" href="contact.html">Start Similar Project</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="lightbox" id="detail-lightbox" role="dialog" aria-modal="true" aria-label="Gallery preview">
+    <button class="lightbox-close" type="button" id="detail-lb-close" aria-label="Close preview">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="lightbox-stage"><img id="detail-lb-img" alt="" /></div>
+    <div class="lightbox-caption"><strong id="detail-lb-cap"></strong></div>
+  </div>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/pages/projects.js"></script>
+</body>
+</html>

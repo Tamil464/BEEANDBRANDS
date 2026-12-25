@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <title>Bee and Brands — Creative &amp; Digital Marketing Agency</title>
+  <meta name="description" content="Bee and Brands is an end-to-end creative and digital agency helping businesses build, launch, grow and maintain their brands." />
+  <meta property="og:title" content="Bee and Brands — Creative & Digital Marketing Agency" />
+  <meta property="og:description" content="Digital marketing, graphic design, branding, photography, videography, motion graphics, social media, and website development." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/bee-mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <!-- 1. HERO — Fullscreen Interactive 3D Creative Hive (Warm White Studio) -->
+    <section class="hero-hive" data-hero-hive aria-labelledby="hero-title">
+      <canvas class="hive-canvas" id="hive-canvas" aria-hidden="true"></canvas>
+
+      <!-- Static Fallback shown only if WebGL is unavailable or context is lost -->
+      <div class="hive-fallback" data-hive-fallback hidden aria-hidden="true">
+        <img class="hive-fallback-main" src="assets/hero-studio.jpg" alt="" />
+        <img class="hive-fallback-accent" src="assets/work-graphic.jpg" alt="" />
+      </div>
+
+      <div class="hive-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-hive-inner">
+        <div class="hero-hive-copy">
+          <div class="hero-badge" data-hive-anim>
+            <img src="assets/bee-mark.png" alt="" width="22" height="22" aria-hidden="true" />
+            <span>Interactive Creative Hive</span>
+          </div>
+
+          <h1 class="display-xl hero-hive-title" id="hero-title" data-hive-anim>
+            Build <span class="gold-underline">Bold.</span><br />
+            Launch Loud.<br />
+            Grow Together.
+          </h1>
+
+          <p class="hero-sub hero-hive-sub" data-hive-anim>
+            Bee and Brands helps businesses build, launch, grow and maintain unforgettable brands—uniting strategy, design, film, motion, social media, digital marketing, and website development under one roof.
+          </p>
+
+          <div class="hero-cta-group hero-hive-ctas" data-hive-anim>
+            <a class="btn btn-gold btn-lg magnetic" href="book.html">
+              <span>Book a Consultation</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn-outline-dark btn-lg" href="portfolio.html">
+              <span>Explore Portfolio</span>
+            </a>
+          </div>
+
+          <div class="hero-pillars hero-hive-pillars" data-hive-anim aria-label="Agency capabilities">
+            <div class="hero-pillar">
+              <strong>10 Services</strong>
+              <span>End-to-end brand scope</span>
+            </div>
+            <div class="hero-pillar">
+              <strong>Full Funnel</strong>
+              <span>Creative + performance</span>
+            </div>
+            <div class="hero-pillar">
+              <strong>One Partner</strong>
+              <span>Build · Launch · Maintain</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="hive-hint" data-hive-anim aria-hidden="true">
+          <span class="hive-hint-dot"></span>
+          <span class="hive-hint-desktop">Move cursor to interact</span>
+          <span class="hive-hint-mobile">Touch &amp; drag to interact</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Soft Grey Discipline Marquee -->
+    <section class="marquee" aria-label="Core disciplines">
+      <div class="marquee-track">
+        <ul class="marquee-group">
+          <li>Digital Marketing</li>
+          <li>Graphic Design</li>
+          <li>Branding &amp; Strategy</li>
+          <li>Social Media Management</li>
+          <li>Photography</li>
+          <li>Videography &amp; Editing</li>
+          <li>Motion Graphics</li>
+          <li>Website Development</li>
+          <li>Creative Campaigns</li>
+          <li>Brand Maintenance</li>
+        </ul>
+        <ul class="marquee-group" aria-hidden="true">
+          <li>Digital Marketing</li>
+          <li>Graphic Design</li>
+          <li>Branding &amp; Strategy</li>
+          <li>Social Media Management</li>
+          <li>Photography</li>
+          <li>Videography &amp; Editing</li>
+          <li>Motion Graphics</li>
+          <li>Website Development</li>
+          <li>Creative Campaigns</li>
+          <li>Brand Maintenance</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT — Soft Light Grey (#F5F5F7) -->
+    <section class="section surface-grey" id="about" aria-labelledby="intro-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-copy">
+            <span class="eyebrow">About Bee and Brands</span>
+            <h2 class="display-lg" id="intro-title">Clarity, creativity and technology—built as one system.</h2>
+          </div>
+          <a class="btn btn-outline-dark" href="about.html">About Our Studio →</a>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card span-7 tilt-card reveal">
+            <span class="bento-index">Integrated Model</span>
+            <h3>Strategy, design, production, and digital execution under one roof.</h3>
+            <p class="text-muted-dark">
+              Instead of splitting brand identity, photography, video, social media, ads, and web code across disconnected vendors, one unified creative partner keeps every touchpoint aligned.
+            </p>
+          </article>
+
+          <article class="bento-card bento-card-ivory span-5 tilt-card reveal">
+            <span class="bento-index">Brand Principle</span>
+            <h3>Designed to earn trust at first glance—and sustain it long after launch.</h3>
+            <p class="text-muted-dark" style="font-size:0.96rem;">
+              Clean visual hierarchy, purposeful storytelling, and modern engineering shape every deliverable we craft.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SERVICES — Clean White (#FFFFFF) with Photographic Visuals -->
+    <section class="section surface-white" id="services" aria-labelledby="home-services-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-copy">
+            <span class="eyebrow">Featured Services</span>
+            <h2 class="display-lg" id="home-services-title">Ten disciplines. One unified brand engine.</h2>
+          </div>
+          <a class="btn btn-dark" href="services.html">View All 10 Services →</a>
+        </div>
+        <div class="bento-grid" id="home-services-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. GOLDEN BEAM BRIDGE → PRISM EXPANSION → SELECTED PROJECTS (Cinematic Dark #101010) -->
+    <section class="cinema-chapter" data-cinema-chapter aria-labelledby="home-projects-title">
+      <div class="cinema-beam-rail" aria-hidden="true"><span></span></div>
+
+      <div class="cinema-scroll-stage" data-cinema-stage>
+        <div class="cinema-sticky">
+          <div class="cinema-intro-label" data-cinema-intro>
+            <span class="eyebrow" style="margin-bottom:0;">Entering Selected Work</span>
+          </div>
+
+          <div class="cinema-prism-frame" data-cinema-frame>
+            <img src="assets/hero-futuristic.jpg" alt="Sculptural black glass prism sliced by a golden light beam" loading="lazy" />
+            <div class="cinema-beam-sweep" data-cinema-sweep aria-hidden="true"></div>
+            <div class="cinema-prism-overlay" data-cinema-overlay>
+              <span class="eyebrow" style="color:var(--gold);">Selected Projects</span>
+              <h2 class="display-lg" style="color:var(--ink-on-dark);max-width:18ch;">Craft shaped under golden light.</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cinema-projects-wrap">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-head-copy">
+              <span class="eyebrow" style="color:var(--gold);">Case Studies</span>
+              <h2 class="display-lg" id="home-projects-title" style="color:var(--ink-on-dark);">Selected creative projects</h2>
+              <p class="lead text-muted-light" style="margin-top:0.85rem;">
+                Clearly marked showcase templates ready for your verified client launches in <code>js/data/projects.js</code>.
+              </p>
+            </div>
+            <a class="btn btn-gold" href="projects.html">All Projects →</a>
+          </div>
+          <div class="projects-grid" id="home-projects-grid"></div>
+        </div>
+      </div>
+
+      <div class="cinema-exit-bridge" aria-hidden="true"></div>
+    </section>
+
+    <!-- 5. PORTFOLIO — Spacious Pure White Editorial Gallery (#FFFFFF) -->
+    <section class="section surface-white" id="portfolio" aria-labelledby="home-pf-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-copy">
+            <span class="eyebrow">Featured Portfolio</span>
+            <h2 class="display-lg" id="home-pf-title">Spacious visual craft across design, film, motion &amp; web.</h2>
+          </div>
+          <a class="btn btn-outline-dark" href="portfolio.html">Open Full Gallery →</a>
+        </div>
+        <div class="portfolio-grid" id="home-portfolio-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. BRAND PROCESS — Warm Ivory Background (#FFFAF0) -->
+    <section class="section surface-ivory" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-copy">
+            <span class="eyebrow">Brand Development Process</span>
+            <h2 class="display-lg" id="process-title">Build, launch, grow and maintain—seamlessly.</h2>
+          </div>
+        </div>
+
+        <div class="process-row">
+          <article class="process-node tilt-card reveal">
+            <span class="process-step-num">01</span>
+            <h3>Build</h3>
+            <p>Research, positioning, brand strategy, visual identity, messaging, and foundational design systems.</p>
+          </article>
+          <article class="process-node tilt-card reveal">
+            <span class="process-step-num">02</span>
+            <h3>Launch</h3>
+            <p>Websites, commercial photography, brand films, motion graphics, and coordinated launch campaigns.</p>
+          </article>
+          <article class="process-node tilt-card reveal">
+            <span class="process-step-num">03</span>
+            <h3>Grow</h3>
+            <p>Digital marketing, social media management, advertising creatives, and iterative content testing.</p>
+          </article>
+          <article class="process-node tilt-card reveal">
+            <span class="process-step-num">04</span>
+            <h3>Maintain</h3>
+            <p>Ongoing creative retainers, brand consistency checks, web updates, and quarterly strategy evolution.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CLIENTS — Pure White (#FFFFFF) -->
+    <section class="section surface-white" id="clients" aria-labelledby="home-clients-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-copy">
+            <span class="eyebrow">Client Showcase</span>
+            <h2 class="display-lg" id="home-clients-title">Ready for your real partner logos.</h2>
+            <p class="lead text-muted-dark" style="margin-top:0.85rem;">
+              No invented logos or claims—drop approved partner marks into <code>js/data/clients.js</code> when ready.
+            </p>
+          </div>
+          <a class="btn btn-outline-dark" href="clients.html">Clients &amp; Sectors →</a>
+        </div>
+        <div class="logo-wall" id="home-client-wall"></div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT & BOOKING CTA — Soft Grey (#F5F5F7) with Golden Accents -->
+    <section class="section surface-grey" id="cta">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div class="cta-band-content">
+            <span class="eyebrow">Start a Conversation</span>
+            <h2 class="display-lg">Ready to build, launch, or refresh your brand?</h2>
+            <p class="lead text-muted-dark" style="margin-top:1rem;">
+              Share a project brief or request a consultation slot tailored to your timeline and goals.
+            </p>
+          </div>
+          <div class="cta-band-actions">
+            <a class="btn btn-gold btn-lg magnetic" href="book.html">Book Online →</a>
+            <a class="btn btn-outline-dark btn-lg" href="contact.html">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. FOOTER — Soft Charcoal (#1D1D1F) -->
+  <footer id="site-footer"></footer>
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script type="module" src="js/pages/home.js"></script>
+</body>
+</html>

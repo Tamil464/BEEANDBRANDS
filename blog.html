@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog &amp; Insights — Bee and Brands</title>
+  <meta name="description" content="Practical articles on digital marketing, graphic design tips, branding strategies, and photography insights from Bee and Brands." />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-hero page-hero-ivory">
+      <div class="container page-hero-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span class="sep">/</span><span>Blog</span>
+        </nav>
+        <span class="eyebrow">Insights &amp; Guides</span>
+        <h1 class="display-xl">Ideas for building <span class="gold-underline">sharper brands.</span></h1>
+        <p class="lead text-muted-dark" style="margin-top:1.4rem;">
+          Practical notes on digital marketing, graphic design, branding systems, and photography craft. Add or edit posts in <code>js/data/blog.js</code>.
+        </p>
+      </div>
+    </section>
+
+    <section class="section surface-light-alt">
+      <div class="container">
+        <div class="portfolio-toolbar">
+          <div class="filter-pills" id="blog-filters" role="group" aria-label="Filter articles by topic"></div>
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <label for="blog-search" class="sr-only">Search articles</label>
+            <input type="search" id="blog-search" placeholder="Search articles..." />
+          </div>
+        </div>
+        <div class="blog-grid" id="blog-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/pages/blog.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+/**
+ * Portfolio Gallery Items — across all requested categories.
+ * Currently populated with original showcase concept visuals stored in /assets/.
+ * Replace titles, captions, and image paths with real client work as needed.
+ */
+export const PORTFOLIO_CATEGORIES = [
+  'All',
+  'Graphic Design',
+  'Branding',
+  'Photography',
+  'Social Media',
+  'Video Editing',
+  'Motion Graphics',
+  'Website Design',
+];
+
+export const PORTFOLIO_ITEMS = [
+  {
+    id: 'pf-01',
+    title: 'Obsidian Prism Hero Direction',
+    category: 'Motion Graphics',
+    image: 'assets/hero-futuristic.jpg',
+    caption: 'Showcase visual — 3D glass prism study in #0B0B0B black and #FFB800 golden rim light.',
+    wide: true,
+    year: 'Showcase',
+  },
+  {
+    id: 'pf-02',
+    title: 'Bento Interface System',
+    category: 'Website Design',
+    image: 'assets/work-web.jpg',
+    caption: 'Showcase visual — High-contrast responsive web grid and UI architecture.',
+    wide: false,
+    year: 'Showcase',
+  },
+  {
+    id: 'pf-03',
+    title: 'Modular Packaging Study',
+    category: 'Branding',
+    image: 'assets/work-coffee.jpg',
+    caption: 'Showcase visual — Minimalist tactile packaging identity using charcoal, cream, and amber.',
+    wide: false,
+    year: 'Showcase',
+  },
+  {
+    id: 'pf-04',
+    title: 'Kinetic Torus Sequence',
+    category: 'Motion Graphics',
+    image: 'assets/work-motion.jpg',
+    caption: 'Showcase visual — Floating metallic torus geometry with golden ribbon motion cues.',
+    wide: false,
+    year: 'Showcase',
+  },
+  {
+    id: 'pf-05',
+    title: 'Dual-Device Social Grid',
+    category: 'Social Media',
+    image: 'assets/work-social.jpg',
+    caption: 'Showcase visual — Cohesive visual storytelling templates designed for mobile feeds.',
+    wide: false,
+    year: 'Showcase',
+  },
+  {
+    id: 'pf-06',
+    title: 'Cinema Rig Production Still',
+    category: 'Video Editing',
+    image: 'assets/work-video.jpg',
+    caption: 'Showcase visual — Commercial filming and backlit atmospheric direction.',
+    wide: true,
+    year: 'Showcase',
+  },
+  {
+    id: 'pf-07',
+    title: 'Studio Product Lighting',
+    category: 'Photography',
+    image: 'assets/work-audio.jpg',
+    caption: 'Showcase visual — Precision product photography with directional amber rim lighting.',
+    wide: false,
+    year: 'Showcase',
+  },
+  {
+    id: 'pf-08',
+    title: 'Swiss Grid Print Collateral',
+    category: 'Graphic Design',
+    image: 'assets/work-graphic.jpg',
+    caption: 'Showcase visual — Matte-black hardcover brand book, white stationery, and #FFB800 dividers.',
+    wide: false,
+    year: 'Showcase',
+  },
+  {
+    id: 'pf-09',
+    title: 'Amber Glass Campaign Frame',
+    category: 'Photography',
+    image: 'assets/work-skincare.jpg',
+    caption: 'Showcase visual — Natural sunlit tabletop photography for premium consumer goods.',
+    wide: false,
+    year: 'Showcase',
+  },
+  {
+    id: 'pf-10',
+    title: 'Editorial Motion Portrait',
+    category: 'Social Media',
+    image: 'assets/work-athletics.jpg',
+    caption: 'Showcase visual — Dynamic lifestyle campaign frame with golden-hour shadow geometry.',
+    wide: false,
+    year: 'Showcase',
+  },
+];

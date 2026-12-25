@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Online — Bee and Brands</title>
+  <meta name="description" content="Schedule a consultation with Bee and Brands—choose services, preferred date and time, budget range, and project requirements." />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-hero page-hero-ivory">
+      <div class="container page-hero-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span class="sep">/</span><span>Book Online</span>
+        </nav>
+        <span class="eyebrow">Consultation Booking</span>
+        <h1 class="display-xl">Request your <span class="gold-underline">strategy session.</span></h1>
+        <p class="lead text-muted-dark" style="margin-top:1.4rem;">
+          Pick the services you need, choose a preferred date and time slot, and share your brief in four clear steps.
+        </p>
+      </div>
+    </section>
+
+    <section class="section surface-grey">
+      <div class="container">
+        <div class="split-shell book-shell">
+          <aside class="info-panel reveal">
+            <div>
+              <span class="eyebrow">Live Request Summary</span>
+              <h2 class="display-md">Your session draft</h2>
+            </div>
+            <dl class="info-list" id="booking-live-summary"></dl>
+            <p class="text-muted-dark" style="font-size:0.86rem;">
+              Need a quick question answered first? Visit <a href="contact.html" class="text-gold-ink" style="font-weight:700;text-decoration:underline;">Contact Us</a> or use the floating WhatsApp button.
+            </p>
+          </aside>
+
+          <div class="form-panel reveal">
+            <div class="config-banner" id="book-config-banner" role="note">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;margin-top:2px;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+              <div>
+                <strong>Live calendar not yet connected:</strong> Set <code>bookingFormEndpoint</code> in <code>js/data/site.js</code> (or embed Cal.com / Calendly) to confirm appointments automatically. Until connected, this flow honestly prepares a tentative summary and downloadable <code>.ics</code> draft instead of faking confirmation.
+              </div>
+            </div>
+
+            <div class="booking-steps" role="list" aria-label="Booking steps">
+              <button class="booking-step-tab is-active" type="button" data-step-tab="1"><span>01</span><strong>Services</strong></button>
+              <button class="booking-step-tab" type="button" data-step-tab="2"><span>02</span><strong>Schedule</strong></button>
+              <button class="booking-step-tab" type="button" data-step-tab="3"><span>03</span><strong>Details</strong></button>
+              <button class="booking-step-tab" type="button" data-step-tab="4"><span>04</span><strong>Review</strong></button>
+            </div>
+
+            <!-- Step 1: Service Selection -->
+            <div id="step-1" class="form-grid">
+              <fieldset class="field">
+                <legend>Which services do you want to discuss? *</legend>
+                <div class="choice-group" id="book-services-chips"></div>
+                <p class="field-error" id="book-service-error" role="alert"></p>
+              </fieldset>
+
+              <div class="field">
+                <label for="book-type-select">Consultation Type</label>
+                <select id="book-type-select"></select>
+              </div>
+
+              <div class="booking-nav" style="justify-content:flex-end;">
+                <button class="btn btn-gold" type="button" id="next-1">Continue to Schedule →</button>
+              </div>
+            </div>
+
+            <!-- Step 2: Date & Time -->
+            <div id="step-2" class="form-grid" hidden>
+              <div class="field">
+                <label for="book-date">Preferred Date *</label>
+                <input type="date" id="book-date" />
+                <p class="field-error" id="book-date-error" role="alert"></p>
+              </div>
+
+              <fieldset class="field">
+                <legend>Preferred Time Slot *</legend>
+                <div class="slot-grid" id="book-time-slots"></div>
+                <p class="field-error" id="book-slot-error" role="alert"></p>
+              </fieldset>
+
+              <div class="booking-nav">
+                <button class="btn btn-outline-dark btn-sm" type="button" id="prev-2">← Back</button>
+                <button class="btn btn-gold" type="button" id="next-2">Continue to Details →</button>
+              </div>
+            </div>
+
+            <!-- Step 3: Contact & Project Info -->
+            <div id="step-3" class="form-grid" hidden>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="book-name">Customer Name *</label>
+                  <input type="text" id="book-name" placeholder="Full name" autocomplete="name" />
+                  <p class="field-error" id="book-name-error" role="alert"></p>
+                </div>
+                <div class="field">
+                  <label for="book-phone">Phone Number *</label>
+                  <input type="tel" id="book-phone" placeholder="Phone / WhatsApp" autocomplete="tel" />
+                  <p class="field-error" id="book-phone-error" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="book-email">Email Address *</label>
+                  <input type="email" id="book-email" placeholder="you@company.com" autocomplete="email" />
+                  <p class="field-error" id="book-email-error" role="alert"></p>
+                </div>
+                <div class="field">
+                  <label for="book-budget-select">Budget Selection</label>
+                  <select id="book-budget-select"></select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="book-requirements">Project Requirements</label>
+                <textarea id="book-requirements" rows="4" placeholder="Goals, current challenges, links to existing brand/site, or launch dates..."></textarea>
+              </div>
+
+              <div class="booking-nav">
+                <button class="btn btn-outline-dark btn-sm" type="button" id="prev-3">← Back</button>
+                <button class="btn btn-gold" type="button" id="next-3">Review Request →</button>
+              </div>
+            </div>
+
+            <!-- Step 4: Review & Honest Submission Flow -->
+            <div id="step-4" class="form-grid" hidden>
+              <div>
+                <h2 class="display-md">Review your booking request</h2>
+                <p class="text-muted-dark" style="margin-top:0.4rem;">Confirm your selected details before proceeding.</p>
+              </div>
+              <div class="review-summary" id="book-review-summary"></div>
+
+              <div class="booking-nav">
+                <button class="btn btn-outline-dark btn-sm" type="button" id="prev-4">← Edit Details</button>
+                <button class="btn btn-gold" type="button" id="book-submit-btn">Submit Booking Request →</button>
+              </div>
+
+              <div id="book-final-status" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/pages/book.js"></script>
+</body>
+</html>

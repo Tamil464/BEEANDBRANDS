@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clients — Bee and Brands</title>
+  <meta name="description" content="Explore industries served, client logo showcase slots, verified testimonial placeholders, and featured collaboration templates at Bee and Brands." />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-hero page-hero-white">
+      <div class="container page-hero-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span class="sep">/</span><span>Clients</span>
+        </nav>
+        <span class="eyebrow">Clients &amp; Sectors</span>
+        <h1 class="display-xl">Built for ambitious <span class="gold-underline">partnerships.</span></h1>
+        <p class="lead text-muted-dark" style="margin-top:1.4rem;">
+          Zero invented logos or testimonials. Populate your approved client marks, sectors, and quotes cleanly in <code>js/data/clients.js</code>.
+        </p>
+      </div>
+    </section>
+
+    <section class="section surface-white">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-copy">
+            <span class="eyebrow">Client Logo Gallery</span>
+            <h2 class="display-lg">Partner logo slots</h2>
+          </div>
+          <span class="placeholder-pill">Add Approved Logos Only</span>
+        </div>
+        <div class="logo-wall" id="clients-logo-wall"></div>
+      </div>
+    </section>
+
+    <section class="section surface-grey">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-copy">
+            <span class="eyebrow">Industries Served</span>
+            <h2 class="display-lg">Sectors where our end-to-end model fits best.</h2>
+          </div>
+        </div>
+        <div class="bento-grid" id="industries-grid"></div>
+      </div>
+    </section>
+
+    <section class="section surface-light-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-copy">
+            <span class="eyebrow">Client Testimonials</span>
+            <h2 class="display-lg">Verified feedback slots</h2>
+          </div>
+        </div>
+        <div class="bento-grid" id="testimonials-grid"></div>
+      </div>
+    </section>
+
+    <section class="section surface-light">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-copy">
+            <span class="eyebrow">Featured Collaborations</span>
+            <h2 class="display-lg">Multi-discipline collaboration templates</h2>
+          </div>
+        </div>
+        <div class="bento-grid" id="collabs-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/pages/clients.js"></script>
+</body>
+</html>

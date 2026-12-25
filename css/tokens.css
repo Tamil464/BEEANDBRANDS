@@ -1,0 +1,81 @@
+/* ==========================================================================
+   Bee and Brands — Light-Dominant Design System Tokens (85% Light / 15% Dark)
+   Apple-inspired clean presentation with #FFB800 brand gold.
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Core Light-Dominant Surfaces */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f5f5f7;
+  --bg-ivory: #fffaf0;
+  --bg-cinema: #101010;
+  --bg-footer: #1d1d1f;
+
+  /* Typography Colors (WCAG AA+ Verified) */
+  --ink: #1d1d1f;            /* 16.9:1 on #FFFFFF */
+  --ink-secondary: #626267;  /* 6.1:1 on #FFFFFF, 5.6:1 on #F5F5F7 */
+  --ink-tertiary: #717178;   /* 4.9:1 on #FFFFFF */
+  --ink-on-dark: #f5f5f7;
+  --ink-muted-dark: #b8b8be; /* 9.6:1 on #101010 */
+
+  /* Brand Golden Yellow (used selectively for recognition; always #1D1D1F text on gold) */
+  --gold: #ffb800;
+  --gold-hover: #e5a500;
+  --gold-soft: rgba(255, 184, 0, 0.14);
+  --gold-tint: #fff4d1;
+  --gold-text: #8a6200;      /* 5.1:1 on #FFFFFF & #FFFAF0 for small eyebrows/links */
+
+  /* Legacy alias mapping so all existing components inherit cleanly */
+  --black: var(--ink);
+  --black-elevated: #171719;
+  --black-surface: #1e1e20;
+  --black-border: rgba(255, 255, 255, 0.12);
+  --black-border-strong: rgba(255, 255, 255, 0.24);
+  --white: var(--bg-primary);
+  --white-soft: var(--bg-secondary);
+  --white-muted: #ebebf0;
+  --white-border: rgba(29, 29, 31, 0.09);
+  --white-border-strong: rgba(29, 29, 31, 0.18);
+  --text-dark: var(--ink);
+  --text-dark-muted: var(--ink-secondary);
+  --text-light: var(--ink-on-dark);
+  --text-light-muted: var(--ink-muted-dark);
+  --gold-text-on-light: var(--gold-text);
+
+  /* Semantic Status */
+  --error: #c62828;
+  --error-bg: rgba(198, 40, 40, 0.06);
+  --warning-bg: var(--bg-ivory);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Spacing & Radii */
+  --header-h: 72px;
+  --container-max: 1280px;
+  --gutter: clamp(1.25rem, 4vw, 2.75rem);
+
+  --radius-xs: 10px;
+  --radius-sm: 14px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --t-fast: 180ms;
+  --t-med: 340ms;
+
+  /* Soft Natural Shadows (Apple-inspired subtle depth, no neon glow) */
+  --shadow-xs: 0 2px 10px rgba(29, 29, 31, 0.04);
+  --shadow-sm: 0 8px 24px -10px rgba(29, 29, 31, 0.09);
+  --shadow-md: 0 20px 48px -20px rgba(29, 29, 31, 0.13);
+  --shadow-lg: 0 32px 72px -28px rgba(29, 29, 31, 0.18);
+  --shadow-gold: 0 10px 26px -14px rgba(255, 184, 0, 0.55);
+  --shadow-dark: 0 28px 68px -26px rgba(0, 0, 0, 0.5);
+  --shadow-light: var(--shadow-md);
+}

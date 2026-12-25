@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article — Bee and Brands Blog</title>
+  <meta name="description" content="Editorial guide on digital marketing, branding, graphic design, and photography from Bee and Brands." />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header id="site-header"></header>
+  <div class="reading-progress" id="reading-progress" aria-hidden="true"><span></span></div>
+
+  <main id="main-content">
+    <article id="article-root">
+      <section class="page-hero page-hero-ivory">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a><span class="sep">/</span>
+            <a href="blog.html">Blog</a><span class="sep">/</span>
+            <span id="art-category">Article</span>
+          </nav>
+          <h1 class="display-xl" id="art-title" style="max-width:22ch;">Loading article...</h1>
+          <p id="art-meta" style="font-family:var(--font-mono);font-size:0.78rem;color:var(--gold-text);margin-top:1.25rem;text-transform:uppercase;letter-spacing:0.06em;"></p>
+          <div class="detail-hero-img" id="art-cover"></div>
+        </div>
+      </section>
+
+      <section class="section surface-light">
+        <div class="container article-layout">
+          <aside class="article-toc" aria-label="Table of contents">
+            <h2>In this article</h2>
+            <nav id="art-toc"></nav>
+            <button class="btn btn-outline-dark btn-sm btn-block" type="button" id="copy-article-link" style="margin-top:1.25rem;">Copy Article Link</button>
+          </aside>
+          <div class="article-prose" id="art-prose"></div>
+        </div>
+      </section>
+
+      <section class="section surface-light-alt">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head-copy">
+              <span class="eyebrow">Keep Reading</span>
+              <h2 class="display-md">More from the journal</h2>
+            </div>
+            <a class="btn btn-outline-dark btn-sm" href="blog.html">All Articles →</a>
+          </div>
+          <div class="blog-grid" id="art-related"></div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/pages/blog.js"></script>
+</body>
+</html>
